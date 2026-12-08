@@ -20,7 +20,7 @@ export default function App() {
       ) : error ? (
         <p>API unreachable: {error}</p>
       ) : (
-        <p>Checking API...</p>
+        <p>Checking API 1234...</p>
       )}
     </main>
   );
