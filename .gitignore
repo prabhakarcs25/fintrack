@@ -17,3 +17,13 @@ prabhakarsingh63915_db_user
 
 Password
 rwM7mxrg9GgOhiEH
+
+mongosh "mongodb+srv://cluster0.ymkirmy.mongodb.net/" --apiVersion 1 --username prabhakarsingh63915_db_user --password rwM7mxrg9GgOhiEH
+
+
+
+mongodb+srv://prabhakarsingh63915_db_user:rwM7mxrg9GgOhiEH@cluster0.ymkirmy.mongodb.net/
+
+mongosh "mongodb+srv://prabhakarsingh63915_db_user:rwM7mxrg9GgOhiEH@cluster0.ymkirmy.mongodb.net/" --eval "db.adminCommand('ping')"
+
+mongosh "mongodb+srv://prabhakarsingh63915_db_user:rwM7mxrg9GgOhiEH@cluster0.ymkirmy.mongodb.net/" --eval "db.adminCommand('ping')"
